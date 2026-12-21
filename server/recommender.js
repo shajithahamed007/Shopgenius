@@ -47,6 +47,8 @@ export class HybridRecommender {
     this.idf = new Map()
     this.tfidfVectors = new Map()
     this.userInteractions = new Map()
+    this.userVectors = new Map()
+    this.userMap = new Map(this.users.map((u) => [u.id, u]))
     this.itemUserWeights = new Map()
 
     this.#buildContentEmbeddings()
@@ -120,6 +122,11 @@ export class HybridRecommender {
     for (const [pid, vec] of this.itemUserWeights.entries()) {
       this.itemUserWeights.set(pid, normalizeSparse(vec))
     }
+
+    // Build normalized user-item vectors for User-User Collaborative Filtering
+    for (const [uid, uMap] of this.userInteractions.entries()) {
+      this.userVectors.set(uid, normalizeSparse(new Map(uMap)))
+    }
   }
 
   recordInteraction(userId, productId, weight = 2) {
@@ -129,6 +136,14 @@ export class HybridRecommender {
     }
     const uMap = this.userInteractions.get(userId)
     uMap.set(productId, (uMap.get(productId) || 0) + weight)
+    this.userVectors.set(userId, normalizeSparse(new Map(uMap)))
+
+    if (!this.itemUserWeights.has(productId)) {
+      this.itemUserWeights.set(productId, new Map())
+    }
+    const iMap = this.itemUserWeights.get(productId)
+    iMap.set(userId, (iMap.get(userId) || 0) + weight)
+    this.itemUserWeights.set(productId, normalizeSparse(new Map(iMap)))
   }
 
   recordTextTaste(userId, queryText) {
@@ -266,12 +281,38 @@ export class HybridRecommender {
     const interactedIds = new Set(historyMap.keys())
     const candidates = this.products.filter((p) => !interactedIds.has(p.id))
 
+    // User-User Collaborative Filtering: find peers with similar interests
+    const activeUserVec = normalizeSparse(new Map(historyMap))
+    const peerScores = new Map()
+    const topPeerForItem = new Map()
+
+    for (const [otherUid, otherVec] of this.userVectors.entries()) {
+      if (otherUid === userId) continue
+      const sim = dotSparse(activeUserVec, otherVec)
+      if (sim < 0.08) continue
+
+      const otherHistory = this.userInteractions.get(otherUid)
+      if (!otherHistory) continue
+      const peerLabel = this.userMap.get(otherUid)?.name?.split('·')[0].trim() || 'Similar shopper'
+
+      for (const [pid, w] of otherHistory.entries()) {
+        if (interactedIds.has(pid)) continue
+        const contrib = sim * Math.min(w / 5, 1)
+        peerScores.set(pid, (peerScores.get(pid) || 0) + contrib)
+
+        const prevBest = topPeerForItem.get(pid)
+        if (!prevBest || sim > prevBest.sim) {
+          topPeerForItem.set(pid, { peerLabel, sim })
+        }
+      }
+    }
+
     const scored = candidates.map((p) => {
       // 1. Content-Based Score (TF-IDF cosine similarity)
       const contentRaw = dotSparse(userCentroid, this.tfidfVectors.get(p.id))
       const contentScore = Math.min(contentRaw * 1.85, 1)
 
-      // 2. Collaborative Filtering Score (item-item similarity to user's history)
+      // 2. Collaborative Filtering Score (Item-Item + User-User Peer Similarity)
       let collabNumerator = 0
       const targetItemVec = this.itemUserWeights.get(p.id)
       if (targetItemVec && totalWeight > 0) {
@@ -282,7 +323,9 @@ export class HybridRecommender {
           }
         }
       }
-      const collabScore = Math.min((collabNumerator / Math.max(totalWeight, 1)) * 2.6, 1)
+      const itemItemCollab = Math.min((collabNumerator / Math.max(totalWeight, 1)) * 2.6, 1)
+      const peerCollab = Math.min((peerScores.get(p.id) || 0) * 1.1, 1)
+      const collabScore = Math.max(itemItemCollab, peerCollab)
 
       // 3. Cold-Start New Product Boost (if item has 0 interactions, use content + exploration)
       const coldStartBoost = p.isNewArrival ? 0.12 : 0
@@ -292,9 +335,12 @@ export class HybridRecommender {
         0.99
       )
 
+      const peerInfo = topPeerForItem.get(p.id)
       let reason = 'Balanced Hybrid Match'
       if (p.isNewArrival) {
         reason = `New Arrival (Cold-Start) · ${Math.round(contentScore * 100)}% Content Match`
+      } else if (peerInfo && peerCollab >= itemItemCollab && peerCollab >= 0.25) {
+        reason = `Liked by ${peerInfo.peerLabel} (${Math.round(peerInfo.sim * 100)}% similar taste)`
       } else if (contentScore >= collabScore + 0.1) {
         reason = `Content Match · ${p.fabric} & ${p.occasion}`
       } else if (collabScore > contentScore + 0.05) {

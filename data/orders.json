@@ -1,0 +1,33 @@
+[
+  {
+    "id": "ORD-MXWXV282",
+    "createdAt": "2026-12-21T07:13:41.378Z",
+    "accountEmail": "shajithahamed2008@gmail.com",
+    "accountName": "shajithahamed2008",
+    "userId": "user_cold_start",
+    "status": "Confirmed",
+    "paymentMethod": "UPI",
+    "paymentDetail": "",
+    "total": 15097,
+    "items": [
+      {
+        "id": "SG-199",
+        "title": "Crisp Terracotta Poplin Button-Down",
+        "brand": "Aether Wear",
+        "category": "Tops",
+        "price": 4552,
+        "qty": 1,
+        "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "id": "SG-062",
+        "title": "Suede Sage Runner Sneakers",
+        "brand": "Rove",
+        "category": "Footwear",
+        "price": 10545,
+        "qty": 1,
+        "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=600&q=80"
+      }
+    ]
+  }
+]

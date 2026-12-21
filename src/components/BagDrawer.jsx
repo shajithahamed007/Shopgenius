@@ -7,21 +7,48 @@ const PAYMENT_OPTIONS = [
   { id: 'COD', label: 'Cash on Delivery', desc: 'Pay at doorstep', icon: Banknote },
 ]
 
-export default function BagDrawer({ open, onClose, items, onRemove, onClear }) {
+export default function BagDrawer({
+  open,
+  onClose,
+  items,
+  onRemove,
+  onClear,
+  onPlaceOrder,
+  onViewOrders,
+}) {
   const [checkedOut, setCheckedOut] = useState(false)
   const [paymentMethod, setPaymentMethod] = useState('UPI')
   const [upiId, setUpiId] = useState('')
   const [bank, setBank] = useState('HDFC Bank')
   const [paidAmount, setPaidAmount] = useState(0)
+  const [lastOrderId, setLastOrderId] = useState('')
+  const [submitting, setSubmitting] = useState(false)
 
   if (!open) return null
 
   const subtotal = items.reduce((sum, item) => sum + item.price * item.qty, 0)
 
-  function handleCheckout() {
-    setPaidAmount(subtotal)
-    onClear()
-    setCheckedOut(true)
+  async function handleCheckout() {
+    if (submitting || items.length === 0) return
+    setSubmitting(true)
+    const paymentDetail =
+      paymentMethod === 'Netbanking' ? bank : paymentMethod === 'UPI' ? upiId.trim() : ''
+    try {
+      const created = onPlaceOrder
+        ? await onPlaceOrder({
+            items,
+            total: subtotal,
+            paymentMethod,
+            paymentDetail,
+          })
+        : null
+      setLastOrderId(created?.id || '')
+      setPaidAmount(subtotal)
+      onClear()
+      setCheckedOut(true)
+    } finally {
+      setSubmitting(false)
+    }
   }
 
   return (
@@ -55,16 +82,36 @@ export default function BagDrawer({ open, onClose, items, onRemove, onClear }) {
                 <span className="font-semibold text-gray-800">{paymentMethod}</span>
                 {paymentMethod === 'Netbanking' ? ` (${bank})` : ''}.
               </p>
-              <button
-                type="button"
-                onClick={() => {
-                  setCheckedOut(false)
-                  onClose()
-                }}
-                className="mt-5 rounded-full bg-gray-950 px-5 py-2 text-xs font-semibold text-white cursor-pointer"
-              >
-                Continue Browsing
-              </button>
+              {lastOrderId && (
+                <p className="mt-1.5 text-[11px] font-medium text-gray-500">
+                  Order ID: <span className="font-semibold text-gray-800">{lastOrderId}</span>
+                </p>
+              )}
+              <div className="mt-5 flex flex-wrap items-center justify-center gap-2">
+                {onViewOrders && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setCheckedOut(false)
+                      onClose()
+                      onViewOrders()
+                    }}
+                    className="rounded-full border border-gray-200 bg-white px-4 py-2 text-xs font-semibold text-gray-800 hover:bg-gray-50 cursor-pointer"
+                  >
+                    View Order History
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setCheckedOut(false)
+                    onClose()
+                  }}
+                  className="rounded-full bg-gray-950 px-5 py-2 text-xs font-semibold text-white cursor-pointer"
+                >
+                  Continue Browsing
+                </button>
+              </div>
             </div>
           ) : items.length === 0 ? (
             <div className="flex h-full flex-col items-center justify-center text-center text-gray-400">
@@ -173,10 +220,11 @@ export default function BagDrawer({ open, onClose, items, onRemove, onClear }) {
             </div>
             <button
               type="button"
+              disabled={submitting}
               onClick={handleCheckout}
-              className="w-full rounded-full bg-gray-950 py-3 text-sm font-semibold text-white transition hover:bg-gray-800 cursor-pointer"
+              className="w-full rounded-full bg-gray-950 py-3 text-sm font-semibold text-white transition hover:bg-gray-800 disabled:opacity-60 cursor-pointer"
             >
-              Pay ₹{subtotal.toLocaleString('en-IN')} ({paymentMethod})
+              {submitting ? 'Placing Order...' : `Pay ₹${subtotal.toLocaleString('en-IN')} (${paymentMethod})`}
             </button>
           </div>
         )}

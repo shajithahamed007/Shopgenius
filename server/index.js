@@ -1,7 +1,28 @@
 import 'dotenv/config'
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 import express from 'express'
 import cors from 'cors'
 import { HybridRecommender } from './recommender.js'
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url))
+const ordersFilePath = path.resolve(__dirname, '../data/orders.json')
+
+function readOrders() {
+  try {
+    if (!fs.existsSync(ordersFilePath)) return []
+    const raw = fs.readFileSync(ordersFilePath, 'utf8')
+    const parsed = JSON.parse(raw)
+    return Array.isArray(parsed) ? parsed : []
+  } catch {
+    return []
+  }
+}
+
+function writeOrders(orders) {
+  fs.writeFileSync(ordersFilePath, JSON.stringify(orders, null, 2))
+}
 
 const app = express()
 const port = Number(process.env.PORT || 3001)
@@ -136,6 +157,64 @@ app.post('/api/interactions', (req, res) => {
   const weightMap = { view: 1, wishlist: 2, cart: 3, purchase: 5 }
   recommender.recordInteraction(userId, productId, weightMap[eventType] || 1)
   res.json({ ok: true })
+})
+
+app.get('/api/orders', (req, res) => {
+  const email = String(req.query.email || '').trim().toLowerCase()
+  const orders = readOrders()
+  const filtered = email
+    ? orders.filter((o) => String(o.accountEmail || '').toLowerCase() === email)
+    : orders
+  res.json({ orders: filtered })
+})
+
+app.post('/api/orders', (req, res) => {
+  const {
+    accountEmail = '',
+    accountName = 'Shopper',
+    userId = 'user_cold_start',
+    items = [],
+    total = 0,
+    paymentMethod = 'UPI',
+    paymentDetail = '',
+  } = req.body || {}
+
+  if (!Array.isArray(items) || items.length === 0) {
+    return res.status(400).json({ error: 'EMPTY_ORDER', message: 'Order must contain at least one item.' })
+  }
+
+  const order = {
+    id: `ORD-${Date.now().toString(36).toUpperCase()}`,
+    createdAt: new Date().toISOString(),
+    accountEmail: String(accountEmail).trim().toLowerCase(),
+    accountName: String(accountName || 'Shopper'),
+    userId: String(userId || 'user_cold_start'),
+    status: 'Confirmed',
+    paymentMethod: String(paymentMethod || 'UPI'),
+    paymentDetail: String(paymentDetail || ''),
+    total: Number(total) || 0,
+    items: items.map((item) => ({
+      id: item.id,
+      title: item.title,
+      brand: item.brand,
+      category: item.category,
+      price: Number(item.price) || 0,
+      qty: Number(item.qty) || 1,
+      image: item.image,
+    })),
+  }
+
+  const orders = readOrders()
+  orders.unshift(order)
+  writeOrders(orders)
+
+  for (const item of order.items) {
+    if (item.id) {
+      recommender.recordInteraction(order.userId, item.id, 5)
+    }
+  }
+
+  res.status(201).json({ order })
 })
 
 app.post('/api/taste-signal', (req, res) => {

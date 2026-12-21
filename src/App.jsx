@@ -11,6 +11,7 @@ import ProductModal from './components/ProductModal'
 import ChatbotDrawer from './components/ChatbotDrawer'
 import BagDrawer from './components/BagDrawer'
 import WishlistDrawer from './components/WishlistDrawer'
+import OrderHistoryDrawer from './components/OrderHistoryDrawer'
 import AuthProfileModal from './components/AuthProfileModal'
 import AuthGatePage from './components/AuthGatePage'
 import AdminModal from './components/AdminModal'
@@ -41,6 +42,7 @@ export default function App() {
   const [selectedProduct, setSelectedProduct] = useState(null)
   const [wishlistItems, setWishlistItems] = useState([])
   const [bag, setBag] = useState([])
+  const [orders, setOrders] = useState([])
   const [tasteSignals, setTasteSignals] = useState([])
 
   const [account, setAccount] = useState(() => {
@@ -55,6 +57,7 @@ export default function App() {
   const [chatOpen, setChatOpen] = useState(false)
   const [bagOpen, setBagOpen] = useState(false)
   const [wishlistOpen, setWishlistOpen] = useState(false)
+  const [ordersOpen, setOrdersOpen] = useState(false)
   const [authOpen, setAuthOpen] = useState(false)
   const [adminOpen, setAdminOpen] = useState(false)
 
@@ -113,6 +116,22 @@ export default function App() {
   useEffect(() => {
     fetchCatalog()
   }, [fetchCatalog])
+
+  const fetchOrders = useCallback(() => {
+    if (!account?.email) {
+      setOrders([])
+      return
+    }
+    const params = new URLSearchParams({ email: account.email })
+    fetch(`/api/orders?${params}`)
+      .then((r) => r.json())
+      .then((d) => setOrders(d.orders || []))
+      .catch(() => {})
+  }, [account?.email])
+
+  useEffect(() => {
+    fetchOrders()
+  }, [fetchOrders])
 
   // Adapt shopper's fashion taste based on their catalog search queries
   useEffect(() => {
@@ -173,6 +192,33 @@ export default function App() {
     })
   }
 
+  async function handlePlaceOrder({ items, total, paymentMethod, paymentDetail }) {
+    try {
+      const res = await fetch('/api/orders', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          accountEmail: account?.email || '',
+          accountName: account?.name || 'Shopper',
+          userId: activeUserId,
+          items,
+          total,
+          paymentMethod,
+          paymentDetail,
+        }),
+      })
+      const data = await res.json()
+      if (res.ok && data.order) {
+        setOrders((prev) => [data.order, ...prev])
+        fetchRecommendations()
+        return data.order
+      }
+    } catch {
+      // ignore network error
+    }
+    return null
+  }
+
   function handleSignIn(userObj) {
     setAccount(userObj)
     localStorage.setItem('shopgenius_account', JSON.stringify(userObj))
@@ -203,8 +249,10 @@ export default function App() {
         }}
         bagCount={bag.reduce((s, i) => s + i.qty, 0)}
         wishlistCount={wishlistItems.length}
+        ordersCount={orders.length}
         onOpenBag={() => setBagOpen(true)}
         onOpenWishlist={() => setWishlistOpen(true)}
+        onOpenOrders={() => setOrdersOpen(true)}
         onOpenChat={() => setChatOpen(true)}
         account={account}
         onOpenAuth={() => setAuthOpen(true)}
@@ -325,6 +373,20 @@ export default function App() {
         items={bag}
         onRemove={(id) => setBag((prev) => prev.filter((i) => i.id !== id))}
         onClear={() => setBag([])}
+        onPlaceOrder={handlePlaceOrder}
+        onViewOrders={() => setOrdersOpen(true)}
+      />
+
+      <OrderHistoryDrawer
+        open={ordersOpen}
+        onClose={() => setOrdersOpen(false)}
+        orders={orders}
+        onBuyAgain={(item) => {
+          handleAddToBag(item)
+          setOrdersOpen(false)
+          setBagOpen(true)
+        }}
+        onSelectProduct={handleSelectProduct}
       />
 
       <WishlistDrawer
@@ -347,6 +409,8 @@ export default function App() {
         onSignOut={handleSignOut}
         activePersona={activeUser}
         wishlistCount={wishlistItems.length}
+        ordersCount={orders.length}
+        onOpenOrders={() => setOrdersOpen(true)}
         onOpenAdmin={() => setAdminOpen(true)}
       />
 

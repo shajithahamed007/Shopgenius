@@ -4,6 +4,7 @@ import {
   User,
   MessageSquare,
   Heart,
+  Package,
   ShieldCheck,
   LogIn,
 } from 'lucide-react'
@@ -16,8 +17,10 @@ export default function Navbar({
   onSelectUser,
   bagCount,
   wishlistCount,
+  ordersCount = 0,
   onOpenBag,
   onOpenWishlist,
+  onOpenOrders,
   onOpenChat,
   account,
   onOpenAuth,
@@ -89,6 +92,20 @@ export default function Navbar({
               ))}
             </select>
           </div>
+
+          <button
+            type="button"
+            onClick={onOpenOrders}
+            className="relative flex h-9 w-9 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-700 shadow-2xs transition hover:border-gray-300 hover:text-gray-950 cursor-pointer"
+            title="Order History"
+          >
+            <Package className="h-4 w-4" />
+            {ordersCount > 0 && (
+              <span className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-emerald-600 px-1 text-[10px] font-semibold text-white">
+                {ordersCount}
+              </span>
+            )}
+          </button>
 
           <button
             type="button"

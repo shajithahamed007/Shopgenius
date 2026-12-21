@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { X, LogIn, UserCheck, ShieldCheck, LogOut } from 'lucide-react'
+import { X, LogIn, UserCheck, ShieldCheck, LogOut, Package } from 'lucide-react'
 
 const ADMIN_EMAIL = 'shajithahamed2008@gmail.com'
 
@@ -11,6 +11,8 @@ export default function AuthProfileModal({
   onSignOut,
   activePersona,
   wishlistCount,
+  ordersCount = 0,
+  onOpenOrders,
   onOpenAdmin,
 }) {
   const [name, setName] = useState('')
@@ -78,22 +80,41 @@ export default function AuthProfileModal({
               </div>
             </div>
 
-            <div className="grid grid-cols-2 gap-2.5 text-xs">
+            <div className="grid grid-cols-3 gap-2.5 text-xs">
               <div className="rounded-xl bg-[#FAFAFB] p-3">
-                <span className="block text-gray-400">Active Style Profile</span>
+                <span className="block text-gray-400">Style Profile</span>
                 <span className="mt-0.5 block font-semibold text-gray-800 truncate">
                   {activePersona?.name || 'New Visitor'}
                 </span>
               </div>
               <div className="rounded-xl bg-[#FAFAFB] p-3">
-                <span className="block text-gray-400">Saved Wishlist</span>
+                <span className="block text-gray-400">Wishlist</span>
                 <span className="mt-0.5 block font-semibold text-gray-800">
                   {wishlistCount} items
+                </span>
+              </div>
+              <div className="rounded-xl bg-[#FAFAFB] p-3">
+                <span className="block text-gray-400">Orders</span>
+                <span className="mt-0.5 block font-semibold text-gray-800">
+                  {ordersCount} placed
                 </span>
               </div>
             </div>
 
             <div className="flex flex-wrap items-center justify-between gap-2 pt-2">
+              {onOpenOrders && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    onClose()
+                    onOpenOrders()
+                  }}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-gray-200 px-4 py-2 text-xs font-semibold text-gray-800 hover:bg-gray-50 cursor-pointer"
+                >
+                  <Package className="h-3.5 w-3.5" />
+                  Order History
+                </button>
+              )}
               {isAdmin && (
                 <button
                   type="button"

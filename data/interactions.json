@@ -1,0 +1,6722 @@
+[
+  {
+    "userId": "user_maya",
+    "productId": "SG-028",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-166",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-154",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-067",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-110",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-040",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-031",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-119",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-193",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-018",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-083",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-038",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-096",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-204",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-144",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-114",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-024",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-177",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-001",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-004",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-091",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-118",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-139",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_maya",
+    "productId": "SG-063",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-104",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-016",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-143",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-039",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-120",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-057",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-183",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-041",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-122",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-044",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-046",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-075",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-192",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-093",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-025",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-005",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-203",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-167",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-151",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-111",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_aarav",
+    "productId": "SG-147",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-097",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-065",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-092",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-099",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-001",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-153",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-010",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-160",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-108",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-056",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-037",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-144",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-147",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-064",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-156",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-073",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-054",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-162",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-173",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-146",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-199",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-081",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-101",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-042",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-180",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-008",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-036",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-019",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-106",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-093",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-082",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_liam",
+    "productId": "SG-100",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-086",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-143",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-080",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-115",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-048",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-169",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-194",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-104",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-026",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-097",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-129",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-167",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-068",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-093",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-041",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-077",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-183",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-149",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-151",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-188",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-095",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-008",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_1",
+    "productId": "SG-092",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-065",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-142",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-101",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-173",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-163",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-199",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-047",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-009",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-027",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-189",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-124",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-078",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-030",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-162",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-151",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-128",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-145",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-106",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-192",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-156",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-046",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-054",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_2",
+    "productId": "SG-146",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-018",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-157",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-195",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-100",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-069",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-204",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-202",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-083",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-020",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-121",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-063",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-006",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-190",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-132",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-060",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-096",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-177",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-037",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-049",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-033",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-119",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_3",
+    "productId": "SG-166",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-167",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-066",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-030",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-029",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-007",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-065",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-104",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-196",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-194",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-143",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-146",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-111",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-059",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-053",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-008",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-201",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-206",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-115",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-039",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-142",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-095",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_4",
+    "productId": "SG-165",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-154",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-199",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-190",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-162",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-181",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-012",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-081",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-120",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-070",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-056",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-087",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-138",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-019",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-153",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-137",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-189",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-146",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-030",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-055",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-180",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-183",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-173",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-136",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-072",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_5",
+    "productId": "SG-156",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-110",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-114",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-094",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-164",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-204",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-049",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-001",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-108",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-074",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-011",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-135",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-182",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-091",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-139",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-105",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-040",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-009",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-148",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-013",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-126",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-155",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-004",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_6",
+    "productId": "SG-103",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-187",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-104",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-111",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-084",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-098",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-046",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-012",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-050",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-044",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-169",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-023",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-158",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-070",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-086",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-030",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-039",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-170",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-115",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-156",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_7",
+    "productId": "SG-146",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-078",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-074",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-189",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-092",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-055",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-065",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-028",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-081",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-087",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-010",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-027",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-128",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-084",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-138",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-198",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-034",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-199",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-029",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-163",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-072",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-073",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-118",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-054",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-011",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-064",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-066",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-090",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_8",
+    "productId": "SG-180",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-009",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-119",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-031",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-100",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-202",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-137",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-184",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-060",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-020",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-096",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-112",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-090",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-172",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-166",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-108",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-190",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-022",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-117",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-002",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-011",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-063",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-181",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-168",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_9",
+    "productId": "SG-040",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-138",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-025",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-092",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-111",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-203",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-017",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-053",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-115",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-173",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-120",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-003",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-129",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-039",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-205",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-007",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-005",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-206",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-008",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-021",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-032",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-029",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-201",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-030",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-059",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-016",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-093",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-097",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-035",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_10",
+    "productId": "SG-077",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-072",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-145",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-055",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-146",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-082",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-026",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-163",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-002",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-052",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-156",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-092",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-155",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-108",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-066",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-073",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-180",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-079",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-128",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-138",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-160",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-019",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-191",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-054",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-097",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-003",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-064",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_11",
+    "productId": "SG-034",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-063",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-018",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-058",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-191",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-148",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-001",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-047",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-040",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-128",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-155",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-049",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-085",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-182",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-175",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-083",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-110",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-154",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-028",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-204",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-144",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-184",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-202",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-094",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-060",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-074",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-117",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-150",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-190",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-069",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-137",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-200",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_12",
+    "productId": "SG-135",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-070",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-029",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-023",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-101",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-044",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-093",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-046",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-077",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-016",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-197",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-111",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-199",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-030",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-167",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-039",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-194",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-026",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-057",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-113",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-115",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-143",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-165",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-203",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-125",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_13",
+    "productId": "SG-053",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-162",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-046",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-056",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-054",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-106",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-146",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-127",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-019",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-084",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-026",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-117",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-034",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-198",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-070",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-039",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-055",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-172",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-147",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-027",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-003",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-079",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-073",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-081",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-087",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-151",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-110",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-180",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_14",
+    "productId": "SG-136",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-031",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-085",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-112",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-204",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-128",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-121",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-096",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-040",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-109",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-103",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-195",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-037",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-157",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-091",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-123",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-018",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-190",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-117",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-083",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-135",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-175",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-200",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-184",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-094",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-168",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_15",
+    "productId": "SG-011",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-007",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-143",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-106",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-041",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-017",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-093",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-068",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-003",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-066",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-086",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-052",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-092",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-192",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-030",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-142",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-129",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-057",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-173",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-095",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-169",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-016",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-077",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-026",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-147",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-025",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-107",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-097",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_16",
+    "productId": "SG-048",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-189",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-102",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-003",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-097",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-045",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-026",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-151",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-065",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-153",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-092",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-088",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-087",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-119",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-147",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-120",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-090",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-055",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-110",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-111",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-136",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-029",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-081",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-036",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-012",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_17",
+    "productId": "SG-163",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-006",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-144",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-020",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-013",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-148",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-091",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-074",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-022",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-033",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-182",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-114",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-108",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-154",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-060",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-040",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-155",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-121",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-191",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-118",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-024",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-109",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-200",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_18",
+    "productId": "SG-069",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-140",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-050",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-134",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-032",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-084",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-052",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-115",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-041",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-170",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-149",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-129",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-199",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-077",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-201",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-185",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-203",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-080",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-188",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-017",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-173",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-046",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-005",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-039",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-205",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-120",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_19",
+    "productId": "SG-088",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-190",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-038",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-084",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-073",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-151",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-129",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-045",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-003",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-092",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-043",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-180",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-138",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-030",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-101",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-127",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-118",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-011",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-099",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-055",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-189",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-200",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-124",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-052",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-147",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-145",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_20",
+    "productId": "SG-173",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-085",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-150",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-144",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-060",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-006",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-118",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-166",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-126",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-100",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-200",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-103",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-121",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-022",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-148",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-091",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-132",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-033",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-013",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-191",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-137",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-038",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-175",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-002",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-184",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-020",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-190",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-181",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-123",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-168",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-193",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_21",
+    "productId": "SG-182",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-129",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-029",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-111",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-169",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-206",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-101",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-173",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-120",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-147",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-115",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-167",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-146",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-156",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-185",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-170",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-097",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-003",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-050",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-188",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_22",
+    "productId": "SG-056",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-127",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-052",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-054",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-151",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-198",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-145",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-120",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-011",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-055",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-008",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-003",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-138",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-117",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-082",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-065",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-180",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-146",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-056",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-187",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-159",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-010",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-142",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-154",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-115",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_23",
+    "productId": "SG-173",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-150",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-085",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-121",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-004",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-006",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-022",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-164",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-018",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-193",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-024",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-175",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-157",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-063",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-058",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-090",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-110",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-195",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-118",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-181",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-074",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-100",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-013",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-190",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-182",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-135",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-202",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-069",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-011",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-091",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_24",
+    "productId": "SG-002",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-066",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-188",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-012",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-093",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-079",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-111",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-106",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-052",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-143",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-138",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-068",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-088",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-057",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-023",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-169",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-041",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-050",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-046",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-203",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-160",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-201",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-167",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-005",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-065",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-101",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-131",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-120",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-053",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-030",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-104",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_25",
+    "productId": "SG-156",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-101",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-127",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-146",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-073",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-155",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-199",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-045",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-003",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-064",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-120",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-144",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-163",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-027",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-036",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-165",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-054",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-173",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-136",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-081",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-156",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-180",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-172",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-190",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_26",
+    "productId": "SG-189",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-076",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-024",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-144",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-060",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-193",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-175",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-157",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-164",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-202",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-108",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-184",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-011",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-121",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-037",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-103",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-150",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-096",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-020",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-033",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-155",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-058",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-090",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-172",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-114",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-132",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-117",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_27",
+    "productId": "SG-200",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-205",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-192",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-017",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-086",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-044",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-201",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-206",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-107",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-120",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-008",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-196",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-030",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-053",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-101",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-084",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-098",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-088",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-146",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-129",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-007",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-149",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-203",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-104",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-111",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-039",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_28",
+    "productId": "SG-138",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-141",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-191",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-046",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-115",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-057",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-081",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-188",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-079",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-146",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-198",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-084",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-027",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-029",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-173",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-124",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-147",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-001",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-162",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-019",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-151",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-042",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-143",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-036",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-136",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_29",
+    "productId": "SG-056",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-049",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-006",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-155",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-171",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-011",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-195",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-094",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-020",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-168",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-154",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-172",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-150",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-004",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-090",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-130",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-110",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-126",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-202",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-100",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-047",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-135",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-085",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-076",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-103",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-175",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-144",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-123",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-117",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-013",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_30",
+    "productId": "SG-118",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-007",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-071",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-057",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-206",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-185",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-077",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-196",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-116",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-138",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-050",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-167",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-151",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-025",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-041",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-149",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-101",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-043",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-173",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-029",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-093",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-161",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-142",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-059",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-194",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-107",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-005",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-092",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-008",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_31",
+    "productId": "SG-017",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-036",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-200",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-082",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-042",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-160",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-198",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-065",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-173",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-045",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-052",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-120",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-092",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-190",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-003",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-101",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-070",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-145",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-135",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-054",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-171",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_32",
+    "productId": "SG-136",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-139",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-013",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-060",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-076",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-195",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-033",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-154",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-110",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-114",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-100",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-024",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-164",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-157",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-175",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-121",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-117",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-031",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-172",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-132",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_33",
+    "productId": "SG-137",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-169",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-023",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-183",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-156",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-122",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-192",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-059",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-012",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-138",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-098",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-147",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-104",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-101",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-120",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-165",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-079",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-003",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-194",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-151",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-174",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-131",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-161",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-134",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-111",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-107",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-149",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-143",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-160",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-142",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-068",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_34",
+    "productId": "SG-188",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-092",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-136",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-153",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-003",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-087",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-115",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-187",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-143",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-064",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-163",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-156",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-142",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-010",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-082",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-036",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-099",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-138",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-174",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-101",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-073",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-081",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-120",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-072",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-065",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-070",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_35",
+    "productId": "SG-021",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-004",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-063",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-168",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-091",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-011",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-024",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-144",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-047",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-117",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-006",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-150",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-009",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-155",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-013",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-191",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-182",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-038",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-060",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-112",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-100",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-069",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_36",
+    "productId": "SG-126",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-030",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-142",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-089",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-158",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-093",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-025",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-086",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-156",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-066",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-206",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-059",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-170",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-185",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-165",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-044",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-053",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-050",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-169",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-199",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-104",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-115",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-113",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-205",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-043",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-192",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-188",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-201",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_37",
+    "productId": "SG-098",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-097",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-135",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-188",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-064",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-159",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-180",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-028",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-160",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-173",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-115",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-026",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-129",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-051",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-036",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-147",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-183",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-092",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-052",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-045",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-118",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-162",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-034",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_38",
+    "productId": "SG-081",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-166",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-175",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-130",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-137",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-094",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-119",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-085",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-022",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-200",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-202",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-155",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-126",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-184",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-154",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-181",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-193",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-096",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-002",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-132",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-006",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-168",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_39",
+    "productId": "SG-109",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-062",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-113",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-206",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-016",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-012",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-098",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-030",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-120",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-097",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-156",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-115",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-017",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-008",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-183",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-023",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-025",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-026",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-104",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-165",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-095",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_40",
+    "productId": "SG-057",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-054",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-136",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-156",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-120",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-145",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-201",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-109",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-129",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-029",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-151",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-188",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-162",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-072",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-183",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-063",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-147",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-153",
+    "eventType": "wishlist",
+    "weight": 2
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-091",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-082",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-160",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-027",
+    "eventType": "view",
+    "weight": 1
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-065",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-187",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-079",
+    "eventType": "purchase",
+    "weight": 5
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-199",
+    "eventType": "cart",
+    "weight": 3
+  },
+  {
+    "userId": "user_sim_41",
+    "productId": "SG-003",
+    "eventType": "view",
+    "weight": 1
+  }
+]

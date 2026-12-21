@@ -1,0 +1,77 @@
+[
+  {
+    "id": "user_cold_start",
+    "name": "New Visitor (Cold Start)",
+    "badge": "Cold Start · 0 history",
+    "description": "Brand new shopper with zero prior clicks or purchases.",
+    "preferredCategories": [],
+    "preferredOccasions": [],
+    "preferredStyles": [],
+    "isColdStart": true
+  },
+  {
+    "id": "user_maya",
+    "name": "Maya · Minimalist Workwear",
+    "badge": "Returning · Tailored",
+    "description": "Loves structured blazers, silk slip dresses, and neutral workwear.",
+    "preferredCategories": [
+      "Outerwear",
+      "Dresses",
+      "Tops",
+      "Accessories"
+    ],
+    "preferredOccasions": [
+      "Workwear",
+      "Evening"
+    ],
+    "preferredStyles": [
+      "minimalist",
+      "tailored",
+      "elegant"
+    ],
+    "isColdStart": false
+  },
+  {
+    "id": "user_aarav",
+    "name": "Aarav · Streetwear & Sneakers",
+    "badge": "Returning · Streetwear",
+    "description": "Gravitates toward boxy tees, cargo/denim bottoms, and court sneakers.",
+    "preferredCategories": [
+      "Footwear",
+      "Tops",
+      "Bottoms",
+      "Outerwear"
+    ],
+    "preferredOccasions": [
+      "Streetwear",
+      "Weekend"
+    ],
+    "preferredStyles": [
+      "streetwear",
+      "casual",
+      "modern"
+    ],
+    "isColdStart": false
+  },
+  {
+    "id": "user_liam",
+    "name": "Liam · Resort & Linen",
+    "badge": "Returning · Resort",
+    "description": "Prefers breathable linen shirts, drawstring trousers, and woven accessories.",
+    "preferredCategories": [
+      "Tops",
+      "Bottoms",
+      "Accessories"
+    ],
+    "preferredOccasions": [
+      "Resort",
+      "Weekend"
+    ],
+    "preferredStyles": [
+      "breathable",
+      "minimalist",
+      "casual"
+    ],
+    "isColdStart": false
+  }
+]
